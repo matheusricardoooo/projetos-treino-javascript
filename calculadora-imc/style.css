@@ -89,3 +89,28 @@ body {
     border-radius: 5px;
     margin-top: 30px;
 }
+
+@media screen and (max-width: 600px) {
+    .calculadora {
+        width: 90%;
+        height: auto;
+        padding: 30px;
+    }
+
+    .text {
+        font-size: 24px;
+    }
+
+    .campo {
+        font-size: 14px;
+    }
+
+    .btn-calcular {
+        font-size: 18px;
+        height: 45px;
+    }
+
+    .espaco-resultado {
+        height: 80px;
+    }
+}
